@@ -1,0 +1,36 @@
+{
+  "name": "email-cta",
+  "description": "email-only CTA: renders nothing on the web",
+  "expect": [],
+  "empty": true,
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "email-cta",
+          "version": 1,
+          "alignment": "left",
+          "buttonText": "",
+          "buttonUrl": "",
+          "html": "<p>Hello World</p>",
+          "segment": "status:free",
+          "showButton": false,
+          "showDividers": true
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

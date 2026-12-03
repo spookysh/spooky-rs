@@ -1,0 +1,4 @@
+module SpookyFFI {
+    header "spooky_ffi.h"
+    export *
+}

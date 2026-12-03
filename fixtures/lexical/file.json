@@ -1,0 +1,39 @@
+{
+  "name": "file",
+  "description": "file card",
+  "expect": [
+    "kg-file-card",
+    "/content/files/2026/11/doc.pdf",
+    "Download me",
+    "doc.pdf",
+    "kg-file-card-filesize"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "file",
+          "version": 1,
+          "src": "__GHOST_URL__/content/files/2026/11/doc.pdf",
+          "fileTitle": "Download me",
+          "fileCaption": "A description",
+          "fileName": "doc.pdf",
+          "fileSize": 123456
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

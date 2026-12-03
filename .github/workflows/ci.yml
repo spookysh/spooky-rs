@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  rust:
+    name: Test, Zero-Dep FFI & WASM Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+      - name: Run release workspace tests
+        run: cargo test --workspace --release
+      - name: Verify spooky-ffi has zero external dependencies
+        run: |
+          cargo tree -p spooky-ffi
+          # Fail if any non-spooky crate appears in spooky-ffi's dependency tree
+          if cargo tree -p spooky-ffi --prefix none | grep -v '^spooky-'; then
+            echo "ERROR: spooky-ffi must not depend on external crates" >&2
+            exit 1
+          fi
+      - name: Check WASM SIMD128 build
+        run: RUSTFLAGS="-C target-feature=+simd128" cargo check -p spooky-wasm --target wasm32-unknown-unknown --profile wasm-release

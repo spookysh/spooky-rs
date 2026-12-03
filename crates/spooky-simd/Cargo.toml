@@ -1,0 +1,9 @@
+[package]
+name = "spooky-simd"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Cross-platform SIMD byte scanners, UTF-8/UTF-16 counters, and LUT classifiers for Spooky"
+
+[lib]
+crate-type = ["rlib"]

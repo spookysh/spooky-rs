@@ -1,0 +1,12 @@
+[package]
+name = "spooky-json"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Zero-dependency arena JSON parser, SIMD string escaper, and fast integer formatter for Spooky"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+spooky-simd = { path = "../spooky-simd" }

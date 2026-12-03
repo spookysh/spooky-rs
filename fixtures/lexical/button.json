@@ -1,0 +1,36 @@
+{
+  "name": "button",
+  "description": "button card",
+  "expect": [
+    "kg-button-card",
+    "kg-align-center",
+    "href=\"https://example.com/\"",
+    "Click me"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "button",
+          "version": 1,
+          "buttonText": "Click me",
+          "alignment": "center",
+          "buttonUrl": "https://example.com/"
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

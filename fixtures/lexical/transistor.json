@@ -1,0 +1,32 @@
+{
+  "name": "transistor",
+  "description": "transistor podcast embed (members-only by default)",
+  "expect": [
+    "kg-transistor"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "transistor",
+          "version": 1,
+          "accentColor": "#8B5CF6",
+          "backgroundColor": "#FFFFFF"
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

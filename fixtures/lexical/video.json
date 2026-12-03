@@ -1,0 +1,46 @@
+{
+  "name": "video",
+  "description": "video card",
+  "expect": [
+    "kg-video-card",
+    "<video",
+    "__GHOST_URL__/content/media/2026/11/v.mp4",
+    "kg-video-player"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "video",
+          "version": 1,
+          "src": "__GHOST_URL__/content/media/2026/11/v.mp4",
+          "caption": "",
+          "fileName": "v.mp4",
+          "mimeType": "video/mp4",
+          "width": 640,
+          "height": 360,
+          "duration": 75,
+          "thumbnailSrc": "__GHOST_URL__/content/media/2026/11/v_thumb.jpg",
+          "customThumbnailSrc": "",
+          "thumbnailWidth": 640,
+          "thumbnailHeight": 360,
+          "cardWidth": "regular",
+          "loop": false
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

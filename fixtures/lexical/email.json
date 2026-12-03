@@ -1,0 +1,30 @@
+{
+  "name": "email",
+  "description": "email-only card: renders nothing on the web",
+  "expect": [],
+  "empty": true,
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "email",
+          "version": 1,
+          "html": "<p>Only in email</p>"
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

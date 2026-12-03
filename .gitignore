@@ -1,0 +1,4 @@
+/target
+/dist
+**/*.xcframework
+.DS_Store

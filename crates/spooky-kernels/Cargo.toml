@@ -1,0 +1,21 @@
+[package]
+name = "spooky-kernels"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Feature-gated server/Workers compute kernels (CSV, ZIP, Zstd dictionary codec, bcrypt) for Spooky"
+
+[lib]
+crate-type = ["rlib"]
+
+[features]
+default = ["csv", "zip", "zstd", "bcrypt"]
+csv = []
+zip = ["dep:miniz_oxide"]
+zstd = ["dep:zstd-rs"]
+bcrypt = []
+
+[dependencies]
+spooky-simd = { path = "../spooky-simd" }
+miniz_oxide = { version = "0.8", default-features = false, features = ["with-alloc"], optional = true }
+zstd-rs = { version = "0.1.0", optional = true }

@@ -1,0 +1,39 @@
+{
+  "name": "embed",
+  "description": "embed card (video oembed)",
+  "expect": [
+    "kg-embed-card",
+    "<iframe",
+    "youtube.com/embed/x"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "embed",
+          "version": 1,
+          "url": "https://youtu.be/x",
+          "embedType": "video",
+          "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/x?feature=oembed\" frameborder=\"0\" allowfullscreen></iframe>",
+          "metadata": {
+            "title": "A video"
+          },
+          "caption": ""
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

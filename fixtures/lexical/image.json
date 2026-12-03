@@ -1,0 +1,70 @@
+{
+  "name": "image",
+  "description": "image regular / wide / full, with caption and href",
+  "expect": [
+    "kg-image-card",
+    "kg-width-wide",
+    "kg-width-full",
+    "kg-card-hascaption",
+    "<figcaption>",
+    "srcset=",
+    "__GHOST_URL__/content/images/size/w600/2026/11/photo.jpg 600w",
+    "<a href=\"https://example.com/\">",
+    "src=\"__GHOST_URL__/content/images/2026/11/photo.jpg\""
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "image",
+          "version": 1,
+          "src": "__GHOST_URL__/content/images/2026/11/photo.jpg",
+          "width": 3000,
+          "height": 2000,
+          "title": "",
+          "alt": "Alt text",
+          "caption": "",
+          "cardWidth": "regular",
+          "href": ""
+        },
+        {
+          "type": "image",
+          "version": 1,
+          "src": "__GHOST_URL__/content/images/2026/11/photo.jpg",
+          "width": 3000,
+          "height": 2000,
+          "title": "",
+          "alt": "Wide",
+          "caption": "<span style=\"white-space: pre-wrap;\">A </span><b><strong style=\"white-space: pre-wrap;\">caption</strong></b>",
+          "cardWidth": "wide",
+          "href": ""
+        },
+        {
+          "type": "image",
+          "version": 1,
+          "src": "__GHOST_URL__/content/images/2026/11/photo.jpg",
+          "width": 3000,
+          "height": 2000,
+          "title": "",
+          "alt": "Full",
+          "caption": "",
+          "cardWidth": "full",
+          "href": "https://example.com/"
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "toggle",
+  "description": "toggle card",
+  "expect": [
+    "kg-toggle-card",
+    "kg-toggle-heading-text",
+    "Toggle heading",
+    "Toggle body"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "toggle",
+          "version": 1,
+          "heading": "<span style=\"white-space: pre-wrap;\">Toggle heading</span>",
+          "content": "<p dir=\"ltr\"><span style=\"white-space: pre-wrap;\">Toggle body</span></p>"
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

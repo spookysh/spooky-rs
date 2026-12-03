@@ -1,0 +1,42 @@
+{
+  "name": "codeblock",
+  "description": "code block with language and caption",
+  "expect": [
+    "<pre><code class=\"language-js\">const a = 1 &lt; 2</code></pre>",
+    "kg-code-card",
+    "<figcaption>"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "codeblock",
+          "version": 1,
+          "code": "const a = 1 < 2",
+          "language": "js",
+          "caption": "Some code"
+        },
+        {
+          "type": "codeblock",
+          "version": 1,
+          "code": "plain",
+          "language": "",
+          "caption": ""
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

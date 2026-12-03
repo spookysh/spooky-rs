@@ -1,0 +1,76 @@
+{
+  "name": "gallery",
+  "description": "gallery with two rows",
+  "expect": [
+    "kg-gallery-card",
+    "kg-gallery-container",
+    "kg-gallery-row",
+    "kg-gallery-image"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "gallery",
+          "version": 1,
+          "images": [
+            {
+              "row": 0,
+              "src": "__GHOST_URL__/content/images/2026/11/photo.jpg",
+              "width": 1600,
+              "height": 1200,
+              "fileName": "p0.jpg",
+              "alt": "",
+              "caption": "",
+              "title": ""
+            },
+            {
+              "row": 0,
+              "src": "__GHOST_URL__/content/images/2026/11/photo.jpg",
+              "width": 1600,
+              "height": 1200,
+              "fileName": "p1.jpg",
+              "alt": "",
+              "caption": "",
+              "title": ""
+            },
+            {
+              "row": 0,
+              "src": "__GHOST_URL__/content/images/2026/11/photo.jpg",
+              "width": 1600,
+              "height": 1200,
+              "fileName": "p2.jpg",
+              "alt": "",
+              "caption": "",
+              "title": ""
+            },
+            {
+              "row": 1,
+              "src": "__GHOST_URL__/content/images/2026/11/photo.jpg",
+              "width": 1600,
+              "height": 1200,
+              "fileName": "p3.jpg",
+              "alt": "",
+              "caption": "",
+              "title": ""
+            }
+          ],
+          "caption": "Gallery caption"
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

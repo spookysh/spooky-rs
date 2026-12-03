@@ -1,0 +1,33 @@
+{
+  "name": "markdown",
+  "description": "markdown card",
+  "expect": [
+    "<h1 id=\"md-title\">md title</h1>",
+    "<li>a</li>",
+    "<strong>bold</strong>"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "markdown",
+          "version": 1,
+          "markdown": "# md title\n\n- a\n- b\n\nsome **bold** text"
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

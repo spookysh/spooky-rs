@@ -1,0 +1,30 @@
+{
+  "name": "hr",
+  "description": "horizontal rule",
+  "expect": [
+    "<hr>"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "horizontalrule",
+          "version": 1
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

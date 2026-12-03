@@ -1,0 +1,58 @@
+{
+  "name": "call-to-action",
+  "description": "call-to-action card (sponsor box)",
+  "expect": [
+    "kg-cta-card",
+    "This is a cool advertisement",
+    "kg-cta-button",
+    "SPONSORED"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "call-to-action",
+          "version": 1,
+          "layout": "minimal",
+          "alignment": "left",
+          "textValue": "<p><span style=\"white-space: pre-wrap;\">This is a cool advertisement</span></p>",
+          "showButton": true,
+          "showDividers": true,
+          "buttonText": "click me",
+          "buttonUrl": "https://example.com/",
+          "buttonColor": "#000000",
+          "buttonTextColor": "#ffffff",
+          "hasSponsorLabel": true,
+          "sponsorLabel": "<p><span style=\"white-space: pre-wrap;\">SPONSORED</span></p>",
+          "backgroundColor": "grey",
+          "linkColor": "text",
+          "imageUrl": "__GHOST_URL__/content/images/2026/11/photo.jpg",
+          "imageWidth": 200,
+          "imageHeight": 100,
+          "visibility": {
+            "web": {
+              "nonMember": true,
+              "memberSegment": "status:free,status:-free"
+            },
+            "email": {
+              "memberSegment": "status:free,status:-free"
+            }
+          }
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

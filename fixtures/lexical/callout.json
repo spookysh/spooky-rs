@@ -1,0 +1,36 @@
+{
+  "name": "callout",
+  "description": "callout with emoji",
+  "expect": [
+    "kg-callout-card",
+    "kg-callout-card-grey",
+    "kg-callout-emoji",
+    "Callout text"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "callout",
+          "version": 1,
+          "calloutText": "<p dir=\"ltr\"><span style=\"white-space: pre-wrap;\">Callout text</span></p>",
+          "calloutEmoji": "💡",
+          "backgroundColor": "grey"
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

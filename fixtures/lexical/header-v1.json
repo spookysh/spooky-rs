@@ -1,0 +1,41 @@
+{
+  "name": "header-v1",
+  "description": "header card v1",
+  "expect": [
+    "kg-header-card",
+    "kg-size-small",
+    "kg-style-dark",
+    "Header one"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "header",
+          "version": 1,
+          "size": "small",
+          "style": "dark",
+          "buttonEnabled": true,
+          "buttonUrl": "https://example.com/",
+          "buttonText": "Go",
+          "header": "Header one",
+          "subheader": "Sub one",
+          "backgroundImageSrc": ""
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

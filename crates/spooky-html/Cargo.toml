@@ -1,0 +1,13 @@
+[package]
+name = "spooky-html"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "HTML5 entity decoder, linkedom normalizer, XSS sanitizers, reading time, and search extractor for Spooky"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+spooky-simd = { path = "../spooky-simd" }
+spooky-json = { path = "../spooky-json" }

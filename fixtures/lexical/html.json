@@ -1,0 +1,33 @@
+{
+  "name": "html",
+  "description": "raw html card",
+  "expect": [
+    "<!--kg-card-begin: html-->",
+    "<div class=\"x\">raw <i>html</i></div>",
+    "<!--kg-card-end: html-->"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "html",
+          "version": 1,
+          "html": "<div class=\"x\">raw <i>html</i></div>"
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

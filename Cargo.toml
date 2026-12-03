@@ -1,0 +1,45 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/spooky-simd",
+    "crates/spooky-json",
+    "crates/spooky-html",
+    "crates/spooky-markdown",
+    "crates/spooky-koenig",
+    "crates/spooky-lexical",
+    "crates/spooky-core",
+    "crates/spooky-kernels",
+    "crates/spooky-wasm",
+    "crates/spooky-ffi",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/spookysh/spooky-rs"
+homepage = "https://spooky.sh"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+# Keep unwinding enabled in native release builds so `spooky-ffi`'s
+# `std::panic::catch_unwind` catches any unexpected panic before crossing C ABI.
+panic = "unwind"
+strip = true
+
+[profile.wasm-release]
+inherits = "release"
+# Workers/browser WASM optimizes for compact binary size while preserving SIMD128 speed
+# and abort-on-panic (zero unwind tables).
+opt-level = "s"
+panic = "abort"
+
+# Modular per-crate WASM tuning: keep SIMD, Lexical, Koenig & compute kernels fast (`opt-level = "s"`)
+# while compacting large JSON-lifecycle & dictionary-matcher crates (`opt-level = "z"`).
+[profile.wasm-release.package.spooky-core]
+opt-level = "z"
+
+[profile.wasm-release.package.zstd-rs]
+opt-level = "z"

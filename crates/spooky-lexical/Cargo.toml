@@ -1,0 +1,16 @@
+[package]
+name = "spooky-lexical"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Ghost 6.80 Lexical & Mobiledoc HTML renderer and HTML-to-Lexical converter for Spooky"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+spooky-simd = { path = "../spooky-simd" }
+spooky-json = { path = "../spooky-json" }
+spooky-html = { path = "../spooky-html" }
+spooky-markdown = { path = "../spooky-markdown" }
+spooky-koenig = { path = "../spooky-koenig" }

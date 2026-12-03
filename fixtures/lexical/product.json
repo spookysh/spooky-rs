@@ -1,0 +1,45 @@
+{
+  "name": "product",
+  "description": "product card with rating and button",
+  "expect": [
+    "kg-product-card",
+    "kg-product-card-title",
+    "kg-product-card-rating",
+    "kg-product-card-button",
+    "https://example.com/buy"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "product",
+          "version": 1,
+          "productImageSrc": "__GHOST_URL__/content/images/2026/11/photo.jpg",
+          "productImageWidth": 200,
+          "productImageHeight": 100,
+          "productImageAlt": "",
+          "productTitle": "<span style=\"white-space: pre-wrap;\">A product</span>",
+          "productDescription": "<p><span style=\"white-space: pre-wrap;\">Great.</span></p>",
+          "productRatingEnabled": true,
+          "productStarRating": 4,
+          "productButtonEnabled": true,
+          "productButton": "Buy",
+          "productUrl": "https://example.com/buy"
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

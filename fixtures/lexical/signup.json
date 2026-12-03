@@ -1,0 +1,48 @@
+{
+  "name": "signup",
+  "description": "signup card",
+  "expect": [
+    "kg-signup-card",
+    "data-members-form",
+    "Sign up now",
+    "Subscribe"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "signup",
+          "version": 1,
+          "alignment": "left",
+          "backgroundColor": "#F0F0F0",
+          "backgroundImageSrc": "",
+          "backgroundSize": "cover",
+          "textColor": "#000000",
+          "buttonColor": "accent",
+          "buttonTextColor": "#FFFFFF",
+          "buttonText": "Subscribe",
+          "disclaimer": "<span style=\"white-space: pre-wrap;\">No spam.</span>",
+          "header": "<span style=\"white-space: pre-wrap;\">Sign up now</span>",
+          "layout": "regular",
+          "subheader": "",
+          "successMessage": "Email sent!",
+          "swapped": false,
+          "labels": []
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "audio",
+  "description": "audio card",
+  "expect": [
+    "kg-audio-card",
+    "<audio",
+    "/content/media/2026/11/a.mp3",
+    "Test Audio",
+    "kg-audio-thumbnail"
+  ],
+  "lexical": {
+    "root": {
+      "children": [
+        {
+          "type": "audio",
+          "version": 1,
+          "src": "__GHOST_URL__/content/media/2026/11/a.mp3",
+          "title": "Test Audio",
+          "duration": 60,
+          "mimeType": "audio/mpeg",
+          "thumbnailSrc": "__GHOST_URL__/content/images/2026/11/a_thumb.jpg"
+        },
+        {
+          "children": [],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "paragraph",
+          "version": 1
+        }
+      ],
+      "direction": "ltr",
+      "format": "",
+      "indent": 0,
+      "type": "root",
+      "version": 1
+    }
+  }
+}
