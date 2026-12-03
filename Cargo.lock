@@ -146,6 +146,7 @@ dependencies = [
  "spooky-json",
  "spooky-kernels",
  "spooky-lexical",
+ "spooky-markdown",
  "wasm-bindgen",
 ]
 

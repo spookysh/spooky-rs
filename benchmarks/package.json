@@ -1,0 +1,17 @@
+{
+  "name": "spooky-rs-benchmarks",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible apples-to-apples benchmarks comparing stock Ghost (Node.js @tryghost/* packages) against spooky-rs (WASM SIMD128 & native Rust).",
+  "scripts": {
+    "bench": "node bench-node.mjs"
+  },
+  "dependencies": {
+    "@tryghost/helpers": "latest",
+    "@tryghost/html-to-plaintext": "latest",
+    "@tryghost/kg-default-nodes": "latest",
+    "@tryghost/kg-html-to-lexical": "latest",
+    "@tryghost/kg-lexical-html-renderer": "latest",
+    "@tryghost/kg-markdown-html-renderer": "latest"
+  }
+}

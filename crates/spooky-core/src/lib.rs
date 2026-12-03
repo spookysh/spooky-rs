@@ -1,9 +1,9 @@
-//! Pure, zero-I/O Rust content & domain engine for Spooky (`ghost-cf` / `spooky.sh`).
+//! Pure, zero-I/O Rust content & domain engine for Spooky (`spooky.sh`).
 //!
 //! Shared identically across:
-//! - Cloudflare Workers WASM (`spooky-wasm`, `wasm32-unknown-unknown` + `+simd128`)
-//! - Apple Native iOS / iPadOS / macOS (`spooky-ffi`, C ABI + Swift 6 package)
-//! - Native Rust / Bun tests (`x86_64` / `aarch64`)
+//! - WebAssembly (`spooky-wasm`, `wasm32-unknown-unknown` + `+simd128`)
+//! - Apple & Android Native (`spooky-ffi`, C ABI + Swift 6 package)
+//! - Native Rust (`x86_64` / `aarch64`)
 
 pub use spooky_html as html;
 pub use spooky_json as json;

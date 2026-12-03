@@ -137,6 +137,11 @@ pub fn render_lexical_full(lexical_json: &str, site_url: &str) -> String {
 }
 
 #[wasm_bindgen]
+pub fn render_markdown(markdown: &str) -> String {
+    spooky_markdown::render_markdown(markdown)
+}
+
+#[wasm_bindgen]
 pub fn csv_parse_owned_input(input: CsvInputBuffer, len: usize) -> CsvParseResult {
     CsvParseResult {
         inner: csv::parse_owned_input(input.inner, len),

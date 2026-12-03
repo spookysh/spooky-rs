@@ -2,3 +2,6 @@
 /dist
 **/*.xcframework
 .DS_Store
+benchmarks/node_modules
+benchmarks/generated
+benchmarks/package-lock.json

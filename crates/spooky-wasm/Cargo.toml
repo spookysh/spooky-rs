@@ -11,6 +11,7 @@ crate-type = ["cdylib"]
 [dependencies]
 spooky-core = { path = "../spooky-core" }
 spooky-lexical = { path = "../spooky-lexical" }
+spooky-markdown = { path = "../spooky-markdown" }
 spooky-html = { path = "../spooky-html" }
 spooky-json = { path = "../spooky-json" }
 spooky-kernels = { path = "../spooky-kernels" }
