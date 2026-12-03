@@ -82,20 +82,25 @@ fn crc32_tables() -> &'static [[u32; 256]; 8] {
 /// Computes IEEE 802.3 CRC-32 using hardware CRC32 instructions on ARMv8 when available,
 /// or slicing-by-8 with lazy table initialization (zero .rodata bloat).
 pub fn crc32_ieee(data: &[u8]) -> u32 {
+    crc32_ieee_update(0, data)
+}
+
+/// Streaming IEEE 802.3 CRC-32 update (`previous_crc` starts at `0`).
+pub fn crc32_ieee_update(previous_crc: u32, data: &[u8]) -> u32 {
     #[cfg(all(target_arch = "aarch64", target_feature = "crc"))]
     {
         // SAFETY: guarded by `target_feature = "crc"`.
-        return unsafe { crc32_ieee_aarch64(data) };
+        return unsafe { crc32_ieee_aarch64_update(previous_crc, data) };
     }
     #[allow(unreachable_code)]
-    crc32_ieee_slicing8(data)
+    crc32_ieee_slicing8_update(previous_crc, data)
 }
 
 #[cfg(all(target_arch = "aarch64", target_feature = "crc"))]
 #[target_feature(enable = "crc")]
-unsafe fn crc32_ieee_aarch64(data: &[u8]) -> u32 {
+unsafe fn crc32_ieee_aarch64_update(previous_crc: u32, data: &[u8]) -> u32 {
     use core::arch::aarch64::{__crc32b, __crc32d, __crc32h, __crc32w};
-    let mut crc = !0u32;
+    let mut crc = !previous_crc;
     let mut chunks = data.chunks_exact(8);
     for c in &mut chunks {
         let v = u64::from_le_bytes([c[0], c[1], c[2], c[3], c[4], c[5], c[6], c[7]]);
@@ -116,9 +121,9 @@ unsafe fn crc32_ieee_aarch64(data: &[u8]) -> u32 {
     !crc
 }
 
-fn crc32_ieee_slicing8(data: &[u8]) -> u32 {
+fn crc32_ieee_slicing8_update(previous_crc: u32, data: &[u8]) -> u32 {
     let tables = crc32_tables();
-    let mut crc = !0u32;
+    let mut crc = !previous_crc;
     let mut chunks = data.chunks_exact(8);
     for chunk in &mut chunks {
         let v0 = u32::from_le_bytes([chunk[0], chunk[1], chunk[2], chunk[3]]);
@@ -137,6 +142,31 @@ fn crc32_ieee_slicing8(data: &[u8]) -> u32 {
         crc = (crc >> 8) ^ tables[0][((crc as u8) ^ b) as usize];
     }
     !crc
+}
+
+/// Reusable scratch buffer for zero-malloc streaming CRC-32 updates across the WASM boundary.
+pub struct Crc32ScratchBuffer {
+    buf: Vec<u8>,
+}
+
+impl Crc32ScratchBuffer {
+    pub fn new(cap: usize) -> Self {
+        let size = cap.max(4096);
+        Self { buf: vec![0u8; size] }
+    }
+
+    pub fn ptr(&mut self) -> *mut u8 {
+        self.buf.as_mut_ptr()
+    }
+
+    pub fn cap(&self) -> usize {
+        self.buf.len()
+    }
+
+    pub fn update(&self, previous_crc: u32, len: usize) -> u32 {
+        let n = len.min(self.buf.len());
+        crc32_ieee_update(previous_crc, &self.buf[..n])
+    }
 }
 
 /// Matches `isSafeArchivePath` in `src/lib/http-utils.ts` character-for-character.

@@ -257,3 +257,37 @@ pub fn merge_lexical_documents(
         .map(|res| res.to_json())
         .map_err(|msg| JsError::new(&msg))
 }
+
+// ---- Streaming Backup / ZIP Acceleration Exports ----
+
+#[wasm_bindgen]
+pub struct Crc32ScratchBuffer {
+    inner: zip::Crc32ScratchBuffer,
+}
+
+#[wasm_bindgen]
+impl Crc32ScratchBuffer {
+    #[wasm_bindgen(constructor)]
+    pub fn new(cap: usize) -> Self {
+        Self {
+            inner: zip::Crc32ScratchBuffer::new(cap),
+        }
+    }
+
+    pub fn ptr(&mut self) -> *mut u8 {
+        self.inner.ptr()
+    }
+
+    pub fn cap(&self) -> usize {
+        self.inner.cap()
+    }
+
+    pub fn update(&self, previous_crc: u32, len: usize) -> u32 {
+        self.inner.update(previous_crc, len)
+    }
+}
+
+#[wasm_bindgen]
+pub fn crc32_update(previous_crc: u32, bytes: &[u8]) -> u32 {
+    zip::crc32_ieee_update(previous_crc, bytes)
+}
